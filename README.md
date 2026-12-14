@@ -1,6 +1,6 @@
 ## Hi, I'm Sharon 🫣
 
-🔬 Currently working on research tracking CRPD implementation & NLP text analysis of African Literature<br> 🌱 Into AI safety & alignment<br>⚡ I like learning languages and this year we're starting off with ASL while exploring the DMV one neighborhood at a time<br> 📊 I make cool and useful BI tools, reach out if you’re hiring for analytics or data engineering roles in healthcare, social impact or international development.<br>
+🔬 Currently working on the [CRPD Disability Rights Data Dashboard](https://crpd.idppglobal.org) & NLP text analysis of African Literature<br> 🌱 Into AI safety & alignment<br>⚡ I like learning languages and this year we're starting off with ASL while exploring the DMV one neighborhood at a time<br> 📊 I build BI tools and dashboards; reach out if you're hiring data analysts, BI analysts or supply chain analysts in healthcare, social impact or international development.<br>
 
 
 ## 🌐 Connect:
